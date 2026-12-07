@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FGF",
+    "RER",
+    "FFF"
+  ],
+  "key": {
+    "F": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "minecraft:gunpowder" },
+    "R": { "item": "minecraft:redstone" },
+    "E": { "item": "minecraft:ender_pearl" }
+  },
+  "result": {
+    "id": "pythoncomputer:wireless_relay_entity",
+    "count": 1
+  }
+}

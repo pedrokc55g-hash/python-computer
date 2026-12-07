@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FCF",
+    "RER",
+    "FFF"
+  ],
+  "key": {
+    "F": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:chest" },
+    "R": { "item": "minecraft:redstone" },
+    "E": { "item": "minecraft:ender_pearl" }
+  },
+  "result": {
+    "id": "pythoncomputer:wireless_relay_inventory",
+    "count": 1
+  }
+}

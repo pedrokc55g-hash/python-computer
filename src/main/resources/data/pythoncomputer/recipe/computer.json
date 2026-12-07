@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "FVF",
+    "FRF"
+  ],
+  "key": {
+    "F": { "item": "minecraft:iron_ingot" },
+    "V": { "item": "minecraft:glass_pane" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "id": "pythoncomputer:computer",
+    "count": 1
+  }
+}

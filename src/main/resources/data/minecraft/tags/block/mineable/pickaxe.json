@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "pythoncomputer:computer",
+    "pythoncomputer:creative_energy_block",
+    "pythoncomputer:monitor",
+    "pythoncomputer:wireless_redstone_relay",
+    "pythoncomputer:wireless_relay_inventory",
+    "pythoncomputer:wireless_relay_entity"
+  ]
+}

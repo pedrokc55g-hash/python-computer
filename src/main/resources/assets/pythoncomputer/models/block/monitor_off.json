@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "pythoncomputer:block/monitor_side",
+    "front": "pythoncomputer:block/monitor_front_off",
+    "side": "pythoncomputer:block/monitor_side"
+  }
+}

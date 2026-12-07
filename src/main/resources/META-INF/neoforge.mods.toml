@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="pythoncomputer"
+version="0.1.0"
+displayName="Python Computer"
+authors="Pedro"
+description='''
+Programmable Python-like computers inside Minecraft with a friendly in-game IDE,
+file explorer, syntax highlighting, autocomplete, external monitors, portable memory disks, and FE/RF power.
+'''
+
+[[dependencies.pythoncomputer]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.pythoncomputer]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

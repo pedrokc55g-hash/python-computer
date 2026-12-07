@@ -1,0 +1,11 @@
+{
+  "itemGroup.pythoncomputer": "Python Computer",
+  "block.pythoncomputer.computer": "Python Computer",
+  "block.pythoncomputer.creative_energy_block": "Infinite Energy Generator",
+  "block.pythoncomputer.monitor": "Monitor",
+  "block.pythoncomputer.wireless_redstone_relay": "Wireless Redstone Relay",
+  "block.pythoncomputer.wireless_relay_inventory": "Wireless Inventory Relay",
+  "block.pythoncomputer.wireless_relay_entity": "Wireless Entity Relay",
+  "item.pythoncomputer.memory_disk": "Memory Disk",
+  "item.pythoncomputer.guide_book": "Python Computer Manual"
+}

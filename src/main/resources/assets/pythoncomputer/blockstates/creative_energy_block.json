@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "pythoncomputer:block/creative_energy_block" }
+  }
+}

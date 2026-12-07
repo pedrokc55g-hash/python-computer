@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:iron_nugget" },
+    { "item": "minecraft:lapis_lazuli" }
+  ],
+  "result": {
+    "id": "pythoncomputer:memory_disk",
+    "count": 1
+  }
+}
